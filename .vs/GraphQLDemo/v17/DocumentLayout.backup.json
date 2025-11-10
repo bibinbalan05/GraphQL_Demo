@@ -1,0 +1,560 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\subscriptions\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\subscriptions\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\queries\\usertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\queries\\usertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\queries\\studenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\queries\\studenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\queries\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\queries\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\queries\\isearchresulttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\queries\\isearchresulttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\queries\\instructortype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\queries\\instructortype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\queries\\instructorquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\queries\\instructorquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\queries\\coursetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\queries\\coursetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\queries\\coursequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\queries\\coursequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\mutations\\mutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\mutations\\mutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\mutations\\instructorresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\mutations\\instructorresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\mutations\\instructortypeinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\mutations\\instructortypeinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\mutations\\instructormutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\mutations\\instructormutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\mutations\\coursetypeinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\mutations\\coursetypeinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\mutations\\courseresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\mutations\\courseresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\schema\\mutations\\coursemutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\schema\\mutations\\coursemutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\services\\courses\\coursesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\services\\courses\\coursesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\services\\schooldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\services\\schooldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\dtos\\instructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\dtos\\instructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\validators\\instructortypeinputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\validators\\instructortypeinputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\validators\\coursetypeinputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\validators\\coursetypeinputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\dataloaders\\instructordataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\dataloaders\\instructordataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\services\\instructors\\instructorsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\services\\instructors\\instructorsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|c:\\users\\p10\\desktop\\new project\\graphqldemo\\graphqldemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3793A207-215F-4F06-AE1F-329CB6216F5C}|GraphQLDemo\\GraphQLDemo.API.csproj|solutionrelative:graphqldemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InstructorMutation.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\InstructorMutation.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Mutations\\InstructorMutation.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\InstructorMutation.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Mutations\\InstructorMutation.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:08:34.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InstructorTypeInput.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\InstructorTypeInput.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Mutations\\InstructorTypeInput.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\InstructorTypeInput.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Mutations\\InstructorTypeInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:09:09.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InstructorResult.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\InstructorResult.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Mutations\\InstructorResult.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\InstructorResult.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Mutations\\InstructorResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:09:07.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Mutation.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\Mutation.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Mutations\\Mutation.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\Mutation.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Mutations\\Mutation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:13:34.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseQuery.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\CourseQuery.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Queries\\CourseQuery.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\CourseQuery.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Queries\\CourseQuery.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:09:19.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseType.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\CourseType.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Queries\\CourseType.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\CourseType.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Queries\\CourseType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:13:33.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InstructorQuery.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\InstructorQuery.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Queries\\InstructorQuery.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\InstructorQuery.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Queries\\InstructorQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:20:06.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InstructorType.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\InstructorType.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Queries\\InstructorType.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\InstructorType.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Queries\\InstructorType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:20:26.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISearchResultType.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\ISearchResultType.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Queries\\ISearchResultType.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\ISearchResultType.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Queries\\ISearchResultType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:20:36.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Query.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\Query.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Queries\\Query.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\Query.cs*",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Queries\\Query.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:20:46.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentType.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\StudentType.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Queries\\StudentType.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\StudentType.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Queries\\StudentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:21:01.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserType.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\UserType.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Queries\\UserType.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Queries\\UserType.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Queries\\UserType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:21:11.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Subscription.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Subscriptions\\Subscription.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Subscriptions\\Subscription.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Subscriptions\\Subscription.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Subscriptions\\Subscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:21:21.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CourseTypeInput.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\CourseTypeInput.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Mutations\\CourseTypeInput.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\CourseTypeInput.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Mutations\\CourseTypeInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:08:23.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CourseResult.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\CourseResult.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Mutations\\CourseResult.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\CourseResult.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Mutations\\CourseResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:08:07.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CourseMutation.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\CourseMutation.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Schema\\Mutations\\CourseMutation.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Schema\\Mutations\\CourseMutation.cs",
+              "RelativeToolTip": "GraphQLDemo\\Schema\\Mutations\\CourseMutation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:03:51.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CoursesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Services\\Courses\\CoursesRepository.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Services\\Courses\\CoursesRepository.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Services\\Courses\\CoursesRepository.cs",
+              "RelativeToolTip": "GraphQLDemo\\Services\\Courses\\CoursesRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:09:48.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Startup.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Startup.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Startup.cs",
+              "RelativeToolTip": "GraphQLDemo\\Startup.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:52:16.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SchoolDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Services\\SchoolDbContext.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Services\\SchoolDbContext.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Services\\SchoolDbContext.cs",
+              "RelativeToolTip": "GraphQLDemo\\Services\\SchoolDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:33:07.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Program.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Program.cs",
+              "RelativeToolTip": "GraphQLDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:53:04.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\DTOs\\StudentDTO.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\DTOs\\StudentDTO.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\DTOs\\StudentDTO.cs",
+              "RelativeToolTip": "GraphQLDemo\\DTOs\\StudentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:03:31.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InstructorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\DTOs\\InstructorDTO.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\DTOs\\InstructorDTO.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\DTOs\\InstructorDTO.cs",
+              "RelativeToolTip": "GraphQLDemo\\DTOs\\InstructorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:02:47.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CourseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\DTOs\\CourseDTO.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\DTOs\\CourseDTO.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\DTOs\\CourseDTO.cs",
+              "RelativeToolTip": "GraphQLDemo\\DTOs\\CourseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:47:00.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InstructorTypeInputValidator.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Validators\\InstructorTypeInputValidator.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Validators\\InstructorTypeInputValidator.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Validators\\InstructorTypeInputValidator.cs",
+              "RelativeToolTip": "GraphQLDemo\\Validators\\InstructorTypeInputValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:14:52.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Models\\Subject.cs",
+              "RelativeToolTip": "GraphQLDemo\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:02:20.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CourseTypeInputValidator.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Validators\\CourseTypeInputValidator.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Validators\\CourseTypeInputValidator.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Validators\\CourseTypeInputValidator.cs",
+              "RelativeToolTip": "GraphQLDemo\\Validators\\CourseTypeInputValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:14:40.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GraphQLDemo\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-08T20:56:16.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "InstructorDataLoader.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\DataLoaders\\InstructorDataLoader.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\DataLoaders\\InstructorDataLoader.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\DataLoaders\\InstructorDataLoader.cs",
+              "RelativeToolTip": "GraphQLDemo\\DataLoaders\\InstructorDataLoader.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T20:17:00.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InstructorsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Services\\Instructors\\InstructorsRepository.cs",
+              "RelativeDocumentMoniker": "GraphQLDemo\\Services\\Instructors\\InstructorsRepository.cs",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\Services\\Instructors\\InstructorsRepository.cs",
+              "RelativeToolTip": "GraphQLDemo\\Services\\Instructors\\InstructorsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:10:03.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "GraphQLDemo\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\P10\\Desktop\\New Project\\GraphQLDemo\\GraphQLDemo\\appsettings.Development.json",
+              "RelativeToolTip": "GraphQLDemo\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-08T14:33:43.234Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 266,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+using AppAny.HotChocolate.FluentValidation;
+using FluentValidation.AspNetCore;
+using GraphQLDemo.API.DataLoaders;
+using GraphQLDemo.API.Schema.Mutations;
+using GraphQLDemo.API.Schema.Queries;
+using GraphQLDemo.API.Schema.Subscriptions;
+using GraphQLDemo.API.Services;
+using GraphQLDemo.API.Services.Courses;
+using GraphQLDemo.API.Services.Instructors;
+using GraphQLDemo.API.Validators;
+using Microsoft.EntityFrameworkCore;
+
+namespace GraphQLDemo.API
+{
+    public class Startup
+    {
+        private readonly IConfiguration _configuration;
+
+        public Startup(IConfiguration configuration)
+        {
+            _configuration = configuration;
+        }
+
+        public void ConfigureServices(IServiceCollection services)
+        {
+            services.AddFluentValidation();
+            services.AddTransient<CourseTypeInputValidator>();
+            services.AddTransient<InstructorTypeInputValidator>();
+
+            services.AddGraphQLServer()
+                .AddQueryType<Query>()
+                .AddMutationType<Mutation>()
+                .AddSubscriptionType<Subscription>()
+                .AddType<CourseType>()
+                .AddType<InstructorType>()
+                .AddTypeExtension<CourseQuery>()
+                .AddTypeExtension<InstructorQuery>()
+                .AddTypeExtension<CourseMutation>()
+                .AddTypeExtension<InstructorMutation>()
+                .AddInMemorySubscriptions() 
+                //.AddFiltering()
+                //.AddSorting()
+                //.AddProjections()
+                //.AddAuthorization()
+                .AddFluentValidation(o =>
+                {
+                    o.UseDefaultErrorMapper();
+                });
+            
+
+            string connectionString = _configuration.GetConnectionString("default");
+            services.AddPooledDbContextFactory<SchoolDbContext>(o => o.UseSqlServer(connectionString).LogTo(Console.WriteLine));
+
+            services.AddScoped<CoursesRepository>();
+            services.AddScoped<InstructorsRepository>();
+            services.AddScoped<InstructorDataLoader>();
+        }
+
+        public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+        {
+            if (env.IsDevelopment())
+            {
+                app.UseDeveloperExceptionPage();
+            }
+
+            app.UseRouting();
+
+            //app.UseAuthentication();
+
+            app.UseWebSockets();
+
+            app.UseEndpoints(endpoints =>
+            {
+                endpoints.MapGraphQL();
+            });
+        }
+    }
+}
